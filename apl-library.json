@@ -1,20 +1,20 @@
 {
-  "name": "django_dotenv",
-  "package": "django-dotenv",
-  "version": "1.0.0",
-  "title": "مكتبة django_dotenv — مكتبة dotenv للغة APL للغة APL",
-  "description": "مكتبة dotenv للغة APL. كلمات عربية للغة APL تلف حزمة dotenv.",
-  "entry": "django_dotenv_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "django-dotenv"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "django_dotenv"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-django_dotenv"
+ "name": "django_dotenv",
+ "package": "django-dotenv",
+ "version": "1.0.0",
+ "title": "مكتبة django_dotenv للغة APL",
+ "description": "مكتبة dotenv للغة APL. كلمات عربية للغة APL تلف حزمة dotenv.",
+ "entry": "django_dotenv_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "django-dotenv"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "django_dotenv"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-django_dotenv"
 }
